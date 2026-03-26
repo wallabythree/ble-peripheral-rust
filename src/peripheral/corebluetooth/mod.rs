@@ -16,6 +16,7 @@ use uuid::Uuid;
 
 use super::PeripheralImpl;
 
+#[derive(Debug)]
 pub struct Peripheral {
     manager_tx: Sender<ManagerEvent>,
 }
