@@ -13,6 +13,8 @@ mod winrt;
 #[cfg(target_os = "windows")]
 pub use self::winrt::Peripheral;
 
+mod android;
+
 use crate::{
     error::Error,
     gatt::{peripheral_event::PeripheralEvent, service::Service},
